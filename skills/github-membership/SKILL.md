@@ -46,6 +46,9 @@ by hand.
 
 ## Before proposing a new account
 
+Ask what the member will do on GitHub. If nothing, a page or a line in the
+roster is enough, and having no account is not a discrepancy.
+
 Read GitHub's current
 [terms](https://docs.github.com/en/site-policy/github-terms/github-terms-of-service)
 (Account Requirements). When last read, on 2026-12-13, they asked that a human

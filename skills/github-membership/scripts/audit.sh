@@ -42,7 +42,7 @@ get repos "orgs/$org/repos?per_page=100" '.[].name'
 echo "## Membership"
 while IFS="$tab" read -r login name; do
   if [ "$login" = - ]; then
-    finding "${name:-unnamed}: no account"
+    echo "- ${name:-unnamed}: no account (as the roster says)"
   elif ! has "$login" "$tmp/members"; then
     if has "$login" "$tmp/invited"; then finding "$login: invitation pending"
     else finding "$login: not a member"; fi
